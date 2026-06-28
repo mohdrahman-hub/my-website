@@ -1,0 +1,99 @@
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background: linear-gradient(135deg,#6a11cb,#2575fc,#00c9ff,#92fe9d);
+    background-size:400% 400%;
+    animation:bgAnimation 12s ease infinite;
+    min-height:100vh;
+    color:white;
+}
+
+@keyframes bgAnimation{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* DARK MODE */
+body.dark{
+    background:#111;
+}
+
+/* HEADER */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.3);
+    backdrop-filter:blur(10px);
+}
+
+nav a{
+    color:white;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+/* HERO */
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+/* BUTTONS */
+.btn, .btn2{
+    padding:12px 25px;
+    margin:10px;
+    display:inline-block;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn{
+    background:white;
+    color:#2575fc;
+}
+
+.btn2{
+    background:#25D366;
+    color:white;
+}
+
+/* CONTACT FORM */
+.contact{
+    padding:60px;
+    text-align:center;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    width:300px;
+    margin:auto;
+}
+
+input, textarea{
+    margin:10px 0;
+    padding:10px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    padding:10px;
+    background:#ffeb3b;
+    border:none;
+    cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+}
